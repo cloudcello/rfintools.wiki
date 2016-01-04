@@ -1,25 +1,25 @@
-# Function tradeGraphs()
+## Function tradeGraphs()
 _re-named to tradeGraphs_asp() in rfintools to avoid confusion_
 
-## Work done:
+### Work done:
 1. Fixed NA coloring issue
 `NA values (caused by paramset constraints) were "eating away" palette color as rank() assigns NA highest ranks by default. Fixed.`
 2. Added rainbow palette
 3. Added other experimental palettes
 
-## Demo:
+### Demo:
 
 **The standard 'heat colors' palette**
-_### before_
+_* before_
 ![before](https://usercontent.irccloud-cdn.com/file/dwmgR3fM/)
-_### after_
+_* after_
 ![after](https://usercontent.irccloud-cdn.com/file/1rQZn3ls/)
 
 **The new 'rainbow' palette**
-_### before_
+_* before_
 ![before](https://usercontent.irccloud-cdn.com/file/BXZKKIgx/)
 
-_### after_
+_* after_
 ![after](https://usercontent.irccloud-cdn.com/file/Z9FXWhzA/)
 
 ## Note
