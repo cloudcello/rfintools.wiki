@@ -10,16 +10,16 @@ _re-named to tradeGraphs_asp() in rfintools to avoid confusion_
 ### Demo:
 
 **The standard 'heat colors' palette**
-_* before_
+* _before_
 ![before](https://usercontent.irccloud-cdn.com/file/dwmgR3fM/)
-_* after_
+* _after_
 ![after](https://usercontent.irccloud-cdn.com/file/1rQZn3ls/)
 
 **The new 'rainbow' palette**
-_* before_
+* _before_
 ![before](https://usercontent.irccloud-cdn.com/file/BXZKKIgx/)
 
-_* after_
+* _after_
 ![after](https://usercontent.irccloud-cdn.com/file/Z9FXWhzA/)
 
 ## Note
