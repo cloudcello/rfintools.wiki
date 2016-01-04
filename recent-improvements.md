@@ -4,20 +4,20 @@
 3. Added other experimental palettes
 
 ## Details:
-NA values (caused by paramset constraints) were eating away palette colors. Fixed.
+NA values (caused by paramset constraints) were "eating away" palette color as rank() assigns NA highest ranks by default. Fixed.
 ### Results:
 
-### the standard 'heat colors' palette
-### before
+### The standard 'heat colors' palette
+_### before_
 ![before](https://usercontent.irccloud-cdn.com/file/dwmgR3fM/)
-### after
+_### after_
 ![after](https://usercontent.irccloud-cdn.com/file/1rQZn3ls/)
 
 ### the new 'rainbow' palette
-### before
+_### before_
 ![before](https://usercontent.irccloud-cdn.com/file/BXZKKIgx/)
 
-### after
+_### after_
 ![after](https://usercontent.irccloud-cdn.com/file/Z9FXWhzA/)
 
 ## Note
