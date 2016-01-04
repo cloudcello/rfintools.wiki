@@ -1,18 +1,18 @@
-Function tradeGraphs(): (re-named to tradeGraphs_asp() in rfintools)
+# Function tradeGraphs(): (re-named to tradeGraphs_asp() in rfintools)
 1. Fixed NA coloring issue
 2. Added rainbow palette
 3. Added other experimental palettes
 
-Details:
+## Details:
 NA values (caused by paramset constraints) were eating away palette colors. Fixed.
-Results:
-before
+### Results:
+### before
 ![before](https://usercontent.irccloud-cdn.com/file/BXZKKIgx/)
 
-after
+### after
 ![after](https://usercontent.irccloud-cdn.com/file/Z9FXWhzA/)
 
-standard 'heat colors' palette:
-after
+### standard 'heat colors' palette:
+### after
 ![after](https://usercontent.irccloud-cdn.com/file/1rQZn3ls/)
 
