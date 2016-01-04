@@ -18,3 +18,7 @@ NA values (caused by paramset constraints) were eating away palette colors. Fixe
 ### after
 ![after](https://usercontent.irccloud-cdn.com/file/1rQZn3ls/)
 
+## Note
+It must be noted that the changes in 'height' on the graph are not as dramatic. They are forced through the 'rank()' function. The actual mapping of the z dimension of the dataset on the palette would look as follows:
+
+![](https://usercontent.irccloud-cdn.com/file/0vVWwVbl/)
