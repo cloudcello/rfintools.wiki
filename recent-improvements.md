@@ -1,5 +1,5 @@
 # Function tradeGraphs()
-_(re-named to tradeGraphs_asp() in rfintools)_
+_re-named to tradeGraphs_asp() in rfintools to avoid confusion_
 
 ***
 
@@ -9,15 +9,15 @@ _(re-named to tradeGraphs_asp() in rfintools)_
 
 ## Details:
 NA values (caused by paramset constraints) were "eating away" palette color as rank() assigns NA highest ranks by default. Fixed.
-### Results:
+## Results:
 
-### The standard 'heat colors' palette
+**The standard 'heat colors' palette**
 _### before_
 ![before](https://usercontent.irccloud-cdn.com/file/dwmgR3fM/)
 _### after_
 ![after](https://usercontent.irccloud-cdn.com/file/1rQZn3ls/)
 
-### the new 'rainbow' palette
+**The new 'rainbow' palette**
 _### before_
 ![before](https://usercontent.irccloud-cdn.com/file/BXZKKIgx/)
 
@@ -25,6 +25,6 @@ _### after_
 ![after](https://usercontent.irccloud-cdn.com/file/Z9FXWhzA/)
 
 ## Note
-It must be noted that the changes in 'height' on the graph are not as dramatic. They are forced through the 'rank()' function. The actual mapping of the z dimension of the dataset on the palette would look as follows:
+Changes in 'height' on the graph are not as dramatic as they appear. Colors are forced through the 'rank()' function so all colors of the palette 'participate' in coloring the graph (and only once). The actual mapping of the z dimension of the dataset on the palette would look as follows:
 
 ![](https://usercontent.irccloud-cdn.com/file/0vVWwVbl/)
