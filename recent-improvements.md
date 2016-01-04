@@ -1,15 +1,13 @@
 # Function tradeGraphs()
 _re-named to tradeGraphs_asp() in rfintools to avoid confusion_
 
-***
-
+## Work done:
 1. Fixed NA coloring issue
+`NA values (caused by paramset constraints) were "eating away" palette color as rank() assigns NA highest ranks by default. Fixed.`
 2. Added rainbow palette
 3. Added other experimental palettes
 
-## Details:
-NA values (caused by paramset constraints) were "eating away" palette color as rank() assigns NA highest ranks by default. Fixed.
-## Results:
+## Demo:
 
 **The standard 'heat colors' palette**
 _### before_
