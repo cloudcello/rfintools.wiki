@@ -1,4 +1,5 @@
-# Function tradeGraphs(): (re-named to tradeGraphs_asp() in rfintools)
+# Function tradeGraphs()
+_(re-named to tradeGraphs_asp() in rfintools)_
 1. Fixed NA coloring issue
 2. Added rainbow palette
 3. Added other experimental palettes
