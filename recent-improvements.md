@@ -23,6 +23,6 @@ _re-named to tradeGraphs_asp() in rfintools to avoid confusion_
 ![after](https://usercontent.irccloud-cdn.com/file/Z9FXWhzA/)
 
 ## Note
-Changes in the 'graph height' are not as dramatic as they appear. Colors are forced through the 'rank()' function so all colors of the palette 'participate' in coloring the graph (and only once). The actual mapping of the z dimension of the dataset on the palette would look as follows:
+Changes in the 'graph height' are not as dramatic as they appear. Colors are forced through the 'rank()' function so all colors of the palette 'participate' in coloring the graph (and only once). A range of the 'z' values of the dataset rescaled to match the range of the palette hue values would look as follows:
 
 ![](https://usercontent.irccloud-cdn.com/file/0vVWwVbl/)
