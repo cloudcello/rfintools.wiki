@@ -13,6 +13,8 @@ NA values (caused by paramset constraints) were eating away palette colors. Fixe
 ![after](https://usercontent.irccloud-cdn.com/file/Z9FXWhzA/)
 
 ### standard 'heat colors' palette:
+### before
+![before](https://usercontent.irccloud-cdn.com/file/dwmgR3fM/)
 ### after
 ![after](https://usercontent.irccloud-cdn.com/file/1rQZn3ls/)
 
