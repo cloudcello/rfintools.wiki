@@ -2,10 +2,11 @@
 _re-named to tradeGraphs_asp() in rfintools to avoid confusion_
 
 ### Work done:
-1. Fixed NA coloring issue
+1. Adjusted the scale of the 'y' axis so the aspect ratio of the x and y axes is proportional to the ranges of an analyzed parameters. The bounding box of the graph was a 'forced' cube in the past regardless of the number of parameters along each axis.
+2. Fixed NA coloring issue
 `NA values (caused by paramset constraints) were "eating away" palette color values as rank() assigned highest ranks to NA values by default. Fixed. Now graphs with NAs have equal shares of each color.`
-2. Added rainbow palette
-3. Added other experimental palettes
+3. Added rainbow palette
+4. Added other experimental palettes
 
 ### Demo:
 
