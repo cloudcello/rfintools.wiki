@@ -3,7 +3,7 @@ _re-named to tradeGraphs_asp() in rfintools to avoid confusion_
 
 ### Work done:
 1. Fixed NA coloring issue
-`NA values (caused by paramset constraints) were "eating away" palette color as rank() assigns NA highest ranks by default. Fixed.`
+`NA values (caused by paramset constraints) were "eating away" palette color values as rank() assigned highest ranks to NA values by default. Fixed. Now graphs with NAs have equal shares of each color.`
 2. Added rainbow palette
 3. Added other experimental palettes
 
