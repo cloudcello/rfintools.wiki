@@ -1,6 +1,6 @@
-3D matlab jet scheme 
-vs 
-2D heatmap, jet, virdis (new SciPy default candidate)
+### 3D matlab jet scheme 
+### vs 
+### 2D heatmap, jet, virdis (new SciPy default candidate)
 
 ![](https://usercontent.irccloud-cdn.com/file/D2NRH9F0/apl--3drgl.png)
 ![](https://usercontent.irccloud-cdn.com/file/7Lxj7oFx/atp--heatmap.png)
