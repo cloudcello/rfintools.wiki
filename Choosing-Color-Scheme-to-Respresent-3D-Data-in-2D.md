@@ -1,6 +1,13 @@
-### 3D matlab jet scheme 
+### 3D matlab jet scheme (former Matlab default)
 ### vs 
-### 2D heatmap, jet, virdis (new SciPy default candidate)
+### 2D heatmap, jet, viridis (new SciPy default candidate)
+
+>  The new Matlab default scheme 'parula' has not been included for comparison due to reasons 
+>  discussed in [this video on color theory](https://youtu.be/xAoljeRJ3lU)
+>  (Source: http://rud.is/b/2015/07/20/using-the-new-viridis-colormap-in-r-thanks-to-simon-garnier/;
+>  color theme generator (in python) can be installed from here: http://bids.github.io/colormap/.
+>  Intro to viridis color scheme: https://cran.r-project.org/web/packages/viridis/vignettes/intro-to-viridis.html)
+>
 
 ![](https://usercontent.irccloud-cdn.com/file/D2NRH9F0/apl--3drgl.png)
 ![](https://usercontent.irccloud-cdn.com/file/7Lxj7oFx/atp--heatmap.png)
